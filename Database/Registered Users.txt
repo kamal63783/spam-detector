@@ -1,0 +1,30 @@
+{
+    "phone_number": "9876543210",
+    "name": "Alice Smith",
+    "email": "alice@example.com",
+    "password": "dummy_password1"
+}
+{
+    "phone_number": "5551234567",
+    "name": "Bob Johnson",
+    "email": "bob@example.com",
+    "password": "dummy_password2"
+}
+{
+    "phone_number": "9998887777",
+    "name": "Eva Miller",
+    "email": "eva@example.com",
+    "password": "dummy_password3"
+}
+{
+    "phone_number": "1112223333",
+    "name": "Chris Davis",
+    "email": "chris@example.com",
+    "password": "dummy_password4"
+}
+{
+    "phone_number": "4445556666",
+    "name": "Grace Wilson",
+    "email": "grace@example.com",
+    "password": "dummy_password5"
+}
